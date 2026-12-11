@@ -136,7 +136,7 @@ Working through practical backend development tasks involving Python, REST API d
 **Certifications:** PostgreSQL · Cloud Computing Fundamentals
 
 - **Paytm Build for India AI Hackathon — Bengaluru Edition:** Participated in a build focused on practical AI applications.
-- **ISRO Bharatiya Antariksh Hackathon 2026:** Explored generative-AI-based cloud removal and reconstruction for LISS-IV satellite imagery with team TECH BADGERS.
+- **ISRO Bharatiya Antariksh Hackathon 2026:** Explored generative-AI-based cloud removal and reconstruction for an LISS-IV satellite imagery with team TECH BADGERS.
 - **Atria Hacktoberfest 2026:** Worked on a Gemma-track prototype exploring AI-assisted notice analysis.
 - **AWS Builder Center — Future Builders Connect:** Participated in cloud and AI community learning.
 
