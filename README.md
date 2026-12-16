@@ -9,8 +9,6 @@
 
 **B.E. Information Science & Engineering · 2nd Year · Bengaluru, India**
 
-                                               8.1 / 10 CGPA
-
 </div>
 
 ---
